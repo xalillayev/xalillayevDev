@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XALILLAYEV DEV</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      padding: 55px 18px 40px;
+      font-family: 'Inter', sans-serif;
+      color: white;
+      background:
+        radial-gradient(ellipse at 50% 10%, #555 0%, transparent 45%),
+        linear-gradient(135deg, #242424, #080808 75%);
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Geometrik fon */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      opacity: .7;
+      background:
+        linear-gradient(125deg, transparent 20%, #000 20.2%, transparent 42%),
+        linear-gradient(45deg, transparent 30%, #292929 30.2%, transparent 55%),
+        linear-gradient(155deg, transparent 48%, #000 48.2%, transparent 70%),
+        linear-gradient(25deg, transparent 60%, #353535 60.2%, transparent 80%);
+      background-size: 600px 500px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 610px;
+      margin: auto;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      margin-bottom: 55px;
+    }
+
+    .logo {
+      font-family: 'Orbitron', sans-serif;
+      font-size: clamp(25px, 5vw, 42px);
+      font-weight: 900;
+      letter-spacing: 1px;
+      text-shadow: 0 3px 15px #000;
+    }
+
+    .logo span {
+      color: #ff101d;
+      margin-left: 5px;
+    }
+
+    .subtitle {
+      margin-top: 15px;
+      font-size: 17px;
+      font-weight: 600;
+      text-shadow: 0 2px 8px #000;
+    }
+
+    /* Social cards */
+    .social-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .social-card {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      text-decoration: none;
+      color: white;
+      border: 2px solid #e5e5e5;
+      border-radius: 5px;
+      background:
+        linear-gradient(115deg, #151515 0%, #414141 23%, #080808 48%, #050505 72%, #242424 100%);
+      transition: .3s ease;
+      isolation: isolate;
+    }
+
+    /* Qizil neon geometrik chiziqlar */
+    .social-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        linear-gradient(35deg, transparent 47%, #ff1828 47.3%, transparent 48.5%),
+        linear-gradient(125deg, transparent 35%, #ff1828 35.3%, transparent 36.5%),
+        linear-gradient(145deg, transparent 66%, #ff1828 66.3%, transparent 67%);
+      opacity: .95;
+    }
+
+    .social-card::after {
+      content: "";
+      position: absolute;
+      width: 150px;
+      height: 100%;
+      left: 30%;
+      top: 0;
+      background: linear-gradient(90deg, transparent, #ffffff0c, transparent);
+      transform: skewX(-25deg);
+      pointer-events: none;
+    }
+
+    .social-card:hover {
+      transform: translateY(-4px);
+      border-color: #ff2837;
+      box-shadow: 0 0 18px #ff142b55;
+    }
+
+    .social-icon {
+      width: 65px;
+      min-width: 65px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 34px;
+      z-index: 1;
+    }
+
+    .telegram-icon {
+      color: #28a9e8;
+    }
+
+    .instagram-icon {
+      color: #ff4d91;
+    }
+
+    .github-icon {
+      color: white;
+    }
+
+    .social-info {
+      flex: 1;
+      text-align: center;
+      padding: 10px 15px 10px 0;
+      z-index: 1;
+    }
+
+    .social-info h2 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 19px;
+      font-weight: 900;
+      letter-spacing: .4px;
+    }
+
+    .social-info p {
+      font-size: 15px;
+      font-weight: 700;
+      margin-top: 5px;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      margin-top: 55px;
+    }
+
+    footer p {
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .footer-line {
+      width: 200px;
+      height: 2px;
+      margin: 20px auto;
+      background: linear-gradient(90deg, transparent, #ff1528, white, #ff1528, transparent);
+    }
+
+    .copyright {
+      color: #999;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 45px 15px 30px;
+      }
+
+      header {
+        margin-bottom: 40px;
+      }
+
+      .social-list {
+        gap: 15px;
+      }
+
+      .social-card {
+        min-height: 72px;
+      }
+
+      .social-icon {
+        width: 55px;
+        min-width: 55px;
+        font-size: 29px;
+      }
+
+      .social-info h2 {
+        font-size: 15px;
+      }
+
+      .social-info p {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <header>
+      <h1 class="logo">
+        XALILLAYEV DEV <span>&lt;/&gt;</span>
+      </h1>
+
+      <p class="subtitle">
+        O'zingizga qulay usulda bog'laning!
+      </p>
+    </header>
+
+    <section class="social-list">
+
+      <!-- Telegram profil -->
+      <a href="https://t.me/xalillayeev" target="_blank" class="social-card">
+        <div class="social-icon telegram-icon">
+          <i class="fa-brands fa-telegram"></i>
+        </div>
+        <div class="social-info">
+          <h2>TELEGRAM</h2>
+          <p>@xalillayeev</p>
+        </div>
+      </a>
+
+      <!-- Telegram kanal -->
+      <a href="https://t.me/xalillayevs_blogg" target="_blank" class="social-card">
+        <div class="social-icon telegram-icon">
+          <i class="fa-brands fa-telegram"></i>
+        </div>
+        <div class="social-info">
+          <h2>TELEGRAM KANAL</h2>
+          <p>Obuna bo'ling</p>
+        </div>
+      </a>
+
+      <!-- Instagram -->
+      <a href="https://www.instagram.com/" target="_blank" class="social-card">
+        <div class="social-icon instagram-icon">
+          <i class="fa-brands fa-instagram"></i>
+        </div>
+        <div class="social-info">
+          <h2>INSTAGRAM</h2>
+          <p>Instagram sahifam</p>
+        </div>
+      </a>
+
+      <!-- GitHub -->
+      <a href="https://github.com/xalillayev" target="_blank" class="social-card">
+        <div class="social-icon github-icon">
+          <i class="fa-brands fa-github"></i>
+        </div>
+        <div class="social-info">
+          <h2>GITHUB</h2>
+          <p>xalillayev</p>
+        </div>
+      </a>
+
+    </section>
+
+    <footer>
+      <p>Qo'shimcha ma'lumotlar</p>
+      <div class="footer-line"></div>
+      <p class="copyright">© 2026 XALILLAYEV DEV</p>
+    </footer>
+
+  </main>
+
+</body>
+
+</html>
